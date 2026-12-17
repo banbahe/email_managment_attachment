@@ -1,0 +1,54 @@
+# Archivos de compilación
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Archivos de usuario / IDE
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+*.userprefs
+
+# Cobertura de pruebas
+coverage/
+*.coverage
+*.coveragexml
+TestResults/
+
+# NuGet
+*.nupkg
+packages/
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.assets.json
+
+# Logs
+*.log
+logs/
+
+# Secretos y credenciales NUNCA deben versionarse
+config/client_secret.json
+config/.credentials/
+*.pfx
+*.p12
+secrets.json
+appsettings.*.local.json
+.env
+
+# Archivos temporales
+*.tmp
+*.temp
+[Tt]mp/
+[Dd]ist/
